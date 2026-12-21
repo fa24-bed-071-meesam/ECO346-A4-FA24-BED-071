@@ -1,0 +1,31 @@
+QUESTION 1
+Households read: 19556; missing fies_raw: 617
+Districts: 126
+Map units: 133; with a value: 126; not surveyed: 7
+Districts with fewer than 50 households: 7
+            pslm_name  households  valid_fies     share
+               awaran          46          45 58.784591
+                 duki          37          37 18.954722
+               gwadar          49          47  2.146440
+                kohlu          44          41  2.337191
+              lasbela          43          43  5.470993
+shaheed sikandar abad          37          37 13.488592
+              sherani          26          26  1.867491
+
+QUESTION 2
+Quantile: minimum 0.66; upper breaks 6.37, 9.72, 14.33, 21.06, 58.78; counts [26, 25, 25, 25, 25]
+Fisher–Jenks: minimum 0.66; upper breaks 7.49, 14.80, 23.03, 31.97, 58.78; counts [34, 44, 31, 12, 5]
+Districts whose class differs between schemes: 78
+
+QUESTION 3
+All surveyed households: 12.9%
+Khyber Pakhtunkhwa: 9.0% (districts: khyber 0.7% to tank 28.8%)
+Punjab (incl. Islamabad): 12.7% (districts: gujrat 2.0% to layyah 41.0%)
+Sindh: 13.8% (districts: mir pur khas 4.7% to kashmore 32.0%)
+Balochistan: 20.9% (districts: sherani 1.9% to awaran 58.8%)
+
+QUESTION 4
+k = 71; district: Dadu (code 302)
+Share: 25.33%; households: 104; valid FIES: 104; rank (1 = highest): 16
+Quantile class: 5; Fisher-Jenks class: 4
+Standard error: 6.55; approx. 95% CI: 12.5 to 38.2
